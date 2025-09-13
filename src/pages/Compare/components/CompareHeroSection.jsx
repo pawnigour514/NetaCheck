@@ -78,7 +78,7 @@ const CompareHeroSection = () => {
 
   // Function to fetch comparison data from Gemini API
   const fetchComparisonData = async (leader1, leader2) => {
-    const GEMINI_API_KEY = "AIzaSyD7aVF2Rx0i7KqT3u8gG8JPo8IeWUU0Izc";
+    const GEMINI_API_KEY = "AIzaSyDrABdnm9x7WXO3wMzEUK-VYei-c371kUg";
     const GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent";
     
     try {
